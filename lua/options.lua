@@ -62,7 +62,8 @@ vim.cmd("set backspace=indent,eol,start") -- Backspace behaviour
 
 -- File-Based Settings
 --autocmd FileType python setlocal shiftwidth=4 softtabstop=4 expandtab
-vim.cmd("autocmd BufRead,BufNewFile *.tf,*.tfvars set filetype=terraform")
+vim.cmd("autocmd BufRead,BufNewFile *.tf set filetype=terraform")
+vim.cmd("autocmd BufRead,BufNewFile *.tfvars set filetype=hcl")
 vim.cmd("autocmd FileType c,cpp setlocal ts=8 sw=8 sts=8 noet")
 vim.cmd("autocmd FileType go setlocal ts=8 sw=8 sts=8 noet")
 vim.cmd("autocmd FileType py setlocal ts=4 sw=4 sts=4 et")

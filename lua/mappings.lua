@@ -51,6 +51,9 @@ end, { desc = "Debug last go test" })
 --
 -- Python Debugging
 --
+map("n", "<leader>dpa", function()
+    require("dap-python").attach(vim.fn.input("Port: "))
+end, { desc = "Debug python attach" })
 map("n", "<leader>dpt", function()
     require("dap-python").test_method()
 end, { desc = "Debug python test" })

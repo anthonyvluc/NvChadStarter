@@ -38,7 +38,7 @@ local servers = {
         -- If needed for issues with fmt on save
         -- init_options = {
         --     terraform = {
-        --         path = "/opt/homebrew/bin/terraform"
+        --         path = "/Users/anthonyluc/.asdf/shins/terraform"
         --     }
         -- }
     },
