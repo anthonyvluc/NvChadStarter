@@ -112,10 +112,30 @@ local plugins = {
         "elubow/cql-vim",
         ft = { "cql" },
     },
-    -- GitHub Copilog
-    -- {
-    --     "github/copilot.vim",
-    -- },
+    -- GitHub Copilot
+    {
+        "github/copilot.vim",
+        ft = {
+            "c",
+            "cpp",
+            "go",
+            "python",
+            "typescript",
+            "javascript",
+            "html",
+            "css",
+            "scss",
+            "helm",
+            "lua",
+            "just",
+            "make",
+            "rust",
+            "yaml",
+            "bash",
+            "sh",
+            "terraform",
+        },
+    },
     -- Others
     {
         "towolf/vim-helm",
